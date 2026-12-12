@@ -2,7 +2,7 @@
 
 A simple command-line password generator written in python that creates strong passwords using uppercase/lowercase letters, numbers, and  symbols.
 
-um gerador de senhas simples via terminal feito em python que cria senhas fortes usando letras maiúscula/minúcusla, números e simbolos especiais.
+um gerador de senhas simples via terminal feito em python que cria senhas fortes usando letras maiúscula/minúscula, números e simbolos especiais.
 
 ---
 
